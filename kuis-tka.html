@@ -1,0 +1,640 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kuis Online TKA 40 Soal - Campuran</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #3949ab;
+            color: white;
+            padding: 16px 24px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+        header p {
+            margin: 4px 0 0;
+            font-size: 14px;
+        }
+        main {
+            max-width: 900px;
+            margin: 24px auto;
+            background: white;
+            padding: 20px 24px 32px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-radius: 8px;
+        }
+        .info {
+            font-size: 14px;
+            margin-bottom: 16px;
+            color: #555;
+        }
+        .question {
+            margin-bottom: 18px;
+            padding: 12px 12px 8px;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
+            background: #fafafa;
+        }
+        .question.wrong {
+            border-color: #f44336;
+            background: #ffebee;
+        }
+        .question.correct {
+            border-color: #4caf50;
+            background: #e8f5e9;
+        }
+        .question p {
+            margin: 0 0 8px;
+        }
+        .options label {
+            display: block;
+            margin-bottom: 4px;
+            cursor: pointer;
+        }
+        .options input {
+            margin-right: 6px;
+        }
+        .actions {
+            margin-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        #submitBtn {
+            background: #3949ab;
+            color: white;
+        }
+        #resetBtn {
+            background: #e0e0e0;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 12px 14px;
+            border-radius: 6px;
+            background: #e3f2fd;
+            border: 1px solid #90caf9;
+            font-size: 14px;
+        }
+        .correct-answer-text {
+            font-size: 13px;
+            color: #b71c1c;
+            margin-top: 4px;
+        }
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+            margin: 16px 0 24px;
+        }
+        @media (max-width: 600px) {
+            main {
+                margin: 12px;
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Kuis Online TKA SMK - 40 Soal Campuran</h1>
+    <p>Bahasa Indonesia • Bahasa Inggris • Matematika • IPA</p>
+</header>
+
+<main>
+    <div class="info">
+        Instruksi:
+        <ul>
+            <li>Jawab semua soal dengan memilih salah satu opsi A, B, C, atau D.</li>
+            <li>Klik <b>"Lihat Skor"</b> untuk melihat nilai dan koreksi.</li>
+            <li>Soal yang benar akan diberi warna hijau, dan yang salah warna merah.</li>
+        </ul>
+    </div>
+
+    <form id="quizForm">
+        <!-- Soal 1 -->
+        <div class="question" data-answer="B">
+            <p><b>1.</b> Sinonim kata <i>aktif</i> adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q1" value="A">A. Pasif</label>
+                <label><input type="radio" name="q1" value="B">B. Dinamis</label>
+                <label><input type="radio" name="q1" value="C">C. Lambat</label>
+                <label><input type="radio" name="q1" value="D">D. Diam</label>
+            </div>
+        </div>
+
+        <!-- Soal 2 -->
+        <div class="question" data-answer="A">
+            <p><b>2.</b> Hasil dari 15 × 8 adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q2" value="A">A. 120</label>
+                <label><input type="radio" name="q2" value="B">B. 110</label>
+                <label><input type="radio" name="q2" value="C">C. 100</label>
+                <label><input type="radio" name="q2" value="D">D. 140</label>
+            </div>
+        </div>
+
+        <!-- Soal 3 -->
+        <div class="question" data-answer="B">
+            <p><b>3.</b> What is the opposite of <i>difficult</i>?</p>
+            <div class="options">
+                <label><input type="radio" name="q3" value="A">A. Hard</label>
+                <label><input type="radio" name="q3" value="B">B. Easy</label>
+                <label><input type="radio" name="q3" value="C">C. Slow</label>
+                <label><input type="radio" name="q3" value="D">D. Light</label>
+            </div>
+        </div>
+
+        <!-- Soal 4 -->
+        <div class="question" data-answer="B">
+            <p><b>4.</b> Bagian tumbuhan yang berfungsi menyerap air adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q4" value="A">A. Batang</label>
+                <label><input type="radio" name="q4" value="B">B. Akar</label>
+                <label><input type="radio" name="q4" value="C">C. Bunga</label>
+                <label><input type="radio" name="q4" value="D">D. Daun</label>
+            </div>
+        </div>
+
+        <!-- Soal 5 -->
+        <div class="question" data-answer="B">
+            <p><b>5.</b> “Ia belajar keras sehingga lulus ujian.” Konjungsi “sehingga” menyatakan…</p>
+            <div class="options">
+                <label><input type="radio" name="q5" value="A">A. Pilihan</label>
+                <label><input type="radio" name="q5" value="B">B. Akibat</label>
+                <label><input type="radio" name="q5" value="C">C. Pertentangan</label>
+                <label><input type="radio" name="q5" value="D">D. Tujuan</label>
+            </div>
+        </div>
+
+        <!-- Soal 6 -->
+        <div class="question" data-answer="D">
+            <p><b>6.</b> 3/4 + 1/2 = …</p>
+            <div class="options">
+                <label><input type="radio" name="q6" value="A">A. 5/4</label>
+                <label><input type="radio" name="q6" value="B">B. 3/8</label>
+                <label><input type="radio" name="q6" value="C">C. 7/4</label>
+                <label><input type="radio" name="q6" value="D">D. 3/2</label>
+            </div>
+        </div>
+
+        <!-- Soal 7 -->
+        <div class="question" data-answer="C">
+            <p><b>7.</b> The capital city of Indonesia is…</p>
+            <div class="options">
+                <label><input type="radio" name="q7" value="A">A. Kuala Lumpur</label>
+                <label><input type="radio" name="q7" value="B">B. Manila</label>
+                <label><input type="radio" name="q7" value="C">C. Jakarta</label>
+                <label><input type="radio" name="q7" value="D">D. Bangkok</label>
+            </div>
+        </div>
+
+        <!-- Soal 8 -->
+        <div class="question" data-answer="D">
+            <p><b>8.</b> Energi panas matahari disebut…</p>
+            <div class="options">
+                <label><input type="radio" name="q8" value="A">A. Energi kimia</label>
+                <label><input type="radio" name="q8" value="B">B. Energi listrik</label>
+                <label><input type="radio" name="q8" value="C">C. Energi cahaya</label>
+                <label><input type="radio" name="q8" value="D">D. Energi surya</label>
+            </div>
+        </div>
+
+        <!-- Soal 9 -->
+        <div class="question" data-answer="B">
+            <p><b>9.</b> Antonim kata <i>stabil</i> adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q9" value="A">A. Tetap</label>
+                <label><input type="radio" name="q9" value="B">B. Labil</label>
+                <label><input type="radio" name="q9" value="C">C. Kuat</label>
+                <label><input type="radio" name="q9" value="D">D. Normal</label>
+            </div>
+        </div>
+
+        <!-- Soal 10 -->
+        <div class="question" data-answer="C">
+            <p><b>10.</b> Hasil dari √144 adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q10" value="A">A. 10</label>
+                <label><input type="radio" name="q10" value="B">B. 11</label>
+                <label><input type="radio" name="q10" value="C">C. 12</label>
+                <label><input type="radio" name="q10" value="D">D. 14</label>
+            </div>
+        </div>
+
+        <!-- Soal 11 -->
+        <div class="question" data-answer="B">
+            <p><b>11.</b> What time is “a quarter past seven”?</p>
+            <div class="options">
+                <label><input type="radio" name="q11" value="A">A. 06.45</label>
+                <label><input type="radio" name="q11" value="B">B. 07.15</label>
+                <label><input type="radio" name="q11" value="C">C. 07.45</label>
+                <label><input type="radio" name="q11" value="D">D. 07.30</label>
+            </div>
+        </div>
+
+        <!-- Soal 12 -->
+        <div class="question" data-answer="B">
+            <p><b>12.</b> Hewan yang berkembang biak dengan bertelur disebut…</p>
+            <div class="options">
+                <label><input type="radio" name="q12" value="A">A. Vivipar</label>
+                <label><input type="radio" name="q12" value="B">B. Ovipar</label>
+                <label><input type="radio" name="q12" value="C">C. Ovovivipar</label>
+                <label><input type="radio" name="q12" value="D">D. Metamorf</label>
+            </div>
+        </div>
+
+        <!-- Soal 13 -->
+        <div class="question" data-answer="B">
+            <p><b>13.</b> Kalimat efektif adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q13" value="A">A. Para tamu-tamu datang.</label>
+                <label><input type="radio" name="q13" value="B">B. Kami sudah pergi kemarin.</label>
+                <label><input type="radio" name="q13" value="C">C. Saya tadi telah sudah belajar.</label>
+                <label><input type="radio" name="q13" value="D">D. Untuk supaya belajar harus serius.</label>
+            </div>
+        </div>
+
+        <!-- Soal 14 -->
+        <div class="question" data-answer="A">
+            <p><b>14.</b> 25% dari 200 adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q14" value="A">A. 50</label>
+                <label><input type="radio" name="q14" value="B">B. 25</label>
+                <label><input type="radio" name="q14" value="C">C. 75</label>
+                <label><input type="radio" name="q14" value="D">D. 100</label>
+            </div>
+        </div>
+
+        <!-- Soal 15 -->
+        <div class="question" data-answer="C">
+            <p><b>15.</b> What is the plural of “child”?</p>
+            <div class="options">
+                <label><input type="radio" name="q15" value="A">A. Childs</label>
+                <label><input type="radio" name="q15" value="B">B. Childes</label>
+                <label><input type="radio" name="q15" value="C">C. Children</label>
+                <label><input type="radio" name="q15" value="D">D. Childer</label>
+            </div>
+        </div>
+
+        <!-- Soal 16 -->
+        <div class="question" data-answer="C">
+            <p><b>16.</b> Satuan internasional (SI) untuk massa adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q16" value="A">A. Meter</label>
+                <label><input type="radio" name="q16" value="B">B. Liter</label>
+                <label><input type="radio" name="q16" value="C">C. Kilogram</label>
+                <label><input type="radio" name="q16" value="D">D. Newton</label>
+            </div>
+        </div>
+
+        <!-- Soal 17 -->
+        <div class="question" data-answer="B">
+            <p><b>17.</b> Sinonim kata <i>kompleks</i> adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q17" value="A">A. Sederhana</label>
+                <label><input type="radio" name="q17" value="B">B. Rumit</label>
+                <label><input type="radio" name="q17" value="C">C. Mudah</label>
+                <label><input type="radio" name="q17" value="D">D. Singkat</label>
+            </div>
+        </div>
+
+        <!-- Soal 18 -->
+        <div class="question" data-answer="C">
+            <p><b>18.</b> 9² – 7² = …</p>
+            <div class="options">
+                <label><input type="radio" name="q18" value="A">A. 32</label>
+                <label><input type="radio" name="q18" value="B">B. 20</label>
+                <label><input type="radio" name="q18" value="C">C. 16</label>
+                <label><input type="radio" name="q18" value="D">D. 40</label>
+            </div>
+        </div>
+
+        <!-- Soal 19 -->
+        <div class="question" data-answer="C">
+            <p><b>19.</b> The synonym of <i>happy</i> is…</p>
+            <div class="options">
+                <label><input type="radio" name="q19" value="A">A. Angry</label>
+                <label><input type="radio" name="q19" value="B">B. Sad</label>
+                <label><input type="radio" name="q19" value="C">C. Glad</label>
+                <label><input type="radio" name="q19" value="D">D. Weak</label>
+            </div>
+        </div>
+
+        <!-- Soal 20 -->
+        <div class="question" data-answer="A">
+            <p><b>20.</b> Lapisan atmosfer paling dekat permukaan bumi adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q20" value="A">A. Troposfer</label>
+                <label><input type="radio" name="q20" value="B">B. Stratosfer</label>
+                <label><input type="radio" name="q20" value="C">C. Mesosfer</label>
+                <label><input type="radio" name="q20" value="D">D. Termosfer</label>
+            </div>
+        </div>
+
+        <!-- Soal 21 -->
+        <div class="question" data-answer="C">
+            <p><b>21.</b> Hasil dari 56 ÷ 7 adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q21" value="A">A. 7</label>
+                <label><input type="radio" name="q21" value="B">B. 6</label>
+                <label><input type="radio" name="q21" value="C">C. 8</label>
+                <label><input type="radio" name="q21" value="D">D. 9</label>
+            </div>
+        </div>
+
+        <!-- Soal 22 -->
+        <div class="question" data-answer="A">
+            <p><b>22.</b> Kalimat yang mengandung majas personifikasi adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q22" value="A">A. Angin malam berbisik lembut.</label>
+                <label><input type="radio" name="q22" value="B">B. Dia bagai bulan purnama.</label>
+                <label><input type="radio" name="q22" value="C">C. Matahari seperti bola api.</label>
+                <label><input type="radio" name="q22" value="D">D. Mereka sepandai burung elang.</label>
+            </div>
+        </div>
+
+        <!-- Soal 23 -->
+        <div class="question" data-answer="A">
+            <p><b>23.</b> What is the meaning of “borrow”?</p>
+            <div class="options">
+                <label><input type="radio" name="q23" value="A">A. Meminjam</label>
+                <label><input type="radio" name="q23" value="B">B. Meminjamkan</label>
+                <label><input type="radio" name="q23" value="C">C. Menjual</label>
+                <label><input type="radio" name="q23" value="D">D. Membeli</label>
+            </div>
+        </div>
+
+        <!-- Soal 24 -->
+        <div class="question" data-answer="B">
+            <p><b>24.</b> Benda cair memiliki bentuk…</p>
+            <div class="options">
+                <label><input type="radio" name="q24" value="A">A. Tetap</label>
+                <label><input type="radio" name="q24" value="B">B. Berubah mengikuti wadah</label>
+                <label><input type="radio" name="q24" value="C">C. Tidak dapat dilihat</label>
+                <label><input type="radio" name="q24" value="D">D. Selalu membeku</label>
+            </div>
+        </div>
+
+        <!-- Soal 25 -->
+        <div class="question" data-answer="A">
+            <p><b>25.</b> 5 + 12 × 3 = …</p>
+            <div class="options">
+                <label><input type="radio" name="q25" value="A">A. 41</label>
+                <label><input type="radio" name="q25" value="B">B. 51</label>
+                <label><input type="radio" name="q25" value="C">C. 28</label>
+                <label><input type="radio" name="q25" value="D">D. 36</label>
+            </div>
+        </div>
+
+        <!-- Soal 26 -->
+        <div class="question" data-answer="B">
+            <p><b>26.</b> Kata baku dari <i>apotik</i> adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q26" value="A">A. Apotik</label>
+                <label><input type="radio" name="q26" value="B">B. Apotek</label>
+                <label><input type="radio" name="q26" value="C">C. Apoteek</label>
+                <label><input type="radio" name="q26" value="D">D. Apothik</label>
+            </div>
+        </div>
+
+        <!-- Soal 27 -->
+        <div class="question" data-answer="B">
+            <p><b>27.</b> The opposite of <i>strong</i> is…</p>
+            <div class="options">
+                <label><input type="radio" name="q27" value="A">A. Tough</label>
+                <label><input type="radio" name="q27" value="B">B. Weak</label>
+                <label><input type="radio" name="q27" value="C">C. Heavy</label>
+                <label><input type="radio" name="q27" value="D">D. Full</label>
+            </div>
+        </div>
+
+        <!-- Soal 28 -->
+        <div class="question" data-answer="C">
+            <p><b>28.</b> Sumber energi yang tidak dapat diperbarui adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q28" value="A">A. Angin</label>
+                <label><input type="radio" name="q28" value="B">B. Matahari</label>
+                <label><input type="radio" name="q28" value="C">C. Minyak bumi</label>
+                <label><input type="radio" name="q28" value="D">D. Air</label>
+            </div>
+        </div>
+
+        <!-- Soal 29 -->
+        <div class="question" data-answer="A">
+            <p><b>29.</b> 0,25 = …</p>
+            <div class="options">
+                <label><input type="radio" name="q29" value="A">A. 1/4</label>
+                <label><input type="radio" name="q29" value="B">B. 2/4</label>
+                <label><input type="radio" name="q29" value="C">C. 3/4</label>
+                <label><input type="radio" name="q29" value="D">D. 4/4</label>
+            </div>
+        </div>
+
+        <!-- Soal 30 -->
+        <div class="question" data-answer="B">
+            <p><b>30.</b> Antonim kata <i>optimis</i> adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q30" value="A">A. Pasti</label>
+                <label><input type="radio" name="q30" value="B">B. Pesimis</label>
+                <label><input type="radio" name="q30" value="C">C. Positif</label>
+                <label><input type="radio" name="q30" value="D">D. Berharap</label>
+            </div>
+        </div>
+
+        <!-- Soal 31 -->
+        <div class="question" data-answer="D">
+            <p><b>31.</b> What is the past tense of <i>go</i>?</p>
+            <div class="options">
+                <label><input type="radio" name="q31" value="A">A. Goed</label>
+                <label><input type="radio" name="q31" value="B">B. Wented</label>
+                <label><input type="radio" name="q31" value="C">C. Gone</label>
+                <label><input type="radio" name="q31" value="D">D. Went</label>
+            </div>
+        </div>
+
+        <!-- Soal 32 -->
+        <div class="question" data-answer="B">
+            <p><b>32.</b> Bagian sel tumbuhan yang tidak dimiliki hewan adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q32" value="A">A. Membran sel</label>
+                <label><input type="radio" name="q32" value="B">B. Dinding sel</label>
+                <label><input type="radio" name="q32" value="C">C. Sitoplasma</label>
+                <label><input type="radio" name="q32" value="D">D. Inti sel</label>
+            </div>
+        </div>
+
+        <!-- Soal 33 -->
+        <div class="question" data-answer="B">
+            <p><b>33.</b> Kalimat yang mengandung makna denotatif adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q33" value="A">A. Dia bintang di kelas.</label>
+                <label><input type="radio" name="q33" value="B">B. Rumah itu sangat besar dan megah.</label>
+                <label><input type="radio" name="q33" value="C">C. Hatinya sekeras batu.</label>
+                <label><input type="radio" name="q33" value="D">D. Ia adalah tulang punggung keluarga.</label>
+            </div>
+        </div>
+
+        <!-- Soal 34 -->
+        <div class="question" data-answer="C">
+            <p><b>34.</b> Nilai dari 2³ × 5 adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q34" value="A">A. 20</label>
+                <label><input type="radio" name="q34" value="B">B. 25</label>
+                <label><input type="radio" name="q34" value="C">C. 40</label>
+                <label><input type="radio" name="q34" value="D">D. 45</label>
+            </div>
+        </div>
+
+        <!-- Soal 35 -->
+        <div class="question" data-answer="B">
+            <p><b>35.</b> The meaning of “expensive” is…</p>
+            <div class="options">
+                <label><input type="radio" name="q35" value="A">A. Murah</label>
+                <label><input type="radio" name="q35" value="B">B. Mahal</label>
+                <label><input type="radio" name="q35" value="C">C. Sedikit</label>
+                <label><input type="radio" name="q35" value="D">D. Panjang</label>
+            </div>
+        </div>
+
+        <!-- Soal 36 -->
+        <div class="question" data-answer="B">
+            <p><b>36.</b> Zat yang dapat menghantarkan listrik disebut…</p>
+            <div class="options">
+                <label><input type="radio" name="q36" value="A">A. Isolator</label>
+                <label><input type="radio" name="q36" value="B">B. Konduktor</label>
+                <label><input type="radio" name="q36" value="C">C. Regulator</label>
+                <label><input type="radio" name="q36" value="D">D. Kompresor</label>
+            </div>
+        </div>
+
+        <!-- Soal 37 -->
+        <div class="question" data-answer="A">
+            <p><b>37.</b> Sinonim kata <i>konflik</i> adalah…</p>
+            <div class="options">
+                <label><input type="radio" name="q37" value="A">A. Perselisihan</label>
+                <label><input type="radio" name="q37" value="B">B. Persatuan</label>
+                <label><input type="radio" name="q37" value="C">C. Keharmonisan</label>
+                <label><input type="radio" name="q37" value="D">D. Kesepakatan</label>
+            </div>
+        </div>
+
+        <!-- Soal 38 -->
+        <div class="question" data-answer="A">
+            <p><b>38.</b> 7/8 – 1/2 = …</p>
+            <div class="options">
+                <label><input type="radio" name="q38" value="A">A. 3/8</label>
+                <label><input type="radio" name="q38" value="B">B. 1/8</label>
+                <label><input type="radio" name="q38" value="C">C. 2/8</label>
+                <label><input type="radio" name="q38" value="D">D. 5/8</label>
+            </div>
+        </div>
+
+        <!-- Soal 39 -->
+        <div class="question" data-answer="B">
+            <p><b>39.</b> What is the meaning of “library”?</p>
+            <div class="options">
+                <label><input type="radio" name="q39" value="A">A. Kantor</label>
+                <label><input type="radio" name="q39" value="B">B. Perpustakaan</label>
+                <label><input type="radio" name="q39" value="C">C. Laboratorium</label>
+                <label><input type="radio" name="q39" value="D">D. Kelas</label>
+            </div>
+        </div>
+
+        <!-- Soal 40 -->
+        <div class="question" data-answer="B">
+            <p><b>40.</b> Hewan pemakan tumbuhan disebut…</p>
+            <div class="options">
+                <label><input type="radio" name="q40" value="A">A. Karnivora</label>
+                <label><input type="radio" name="q40" value="B">B. Herbivora</label>
+                <label><input type="radio" name="q40" value="C">C. Omnivora</label>
+                <label><input type="radio" name="q40" value="D">D. Predator</label>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button type="button" id="submitBtn">Lihat Skor</button>
+            <button type="reset" id="resetBtn">Reset Jawaban</button>
+        </div>
+    </form>
+
+    <div id="result" style="display:none;"></div>
+</main>
+
+<footer>
+    Kuis latihan TKA SMK • Semangat belajar dan tetap konsisten! 💪
+</footer>
+
+<script>
+    document.getElementById('submitBtn').addEventListener('click', function() {
+        const questions = document.querySelectorAll('.question');
+        let correct = 0;
+        let total = questions.length;
+
+        questions.forEach((q, index) => {
+            q.classList.remove('correct', 'wrong');
+
+            const correctAnswer = q.getAttribute('data-answer');
+            const name = 'q' + (index + 1);
+            const selected = document.querySelector('input[name="' + name + '"]:checked');
+
+            // Hapus teks jawaban benar sebelumnya jika ada
+            const oldInfo = q.querySelector('.correct-answer-text');
+            if (oldInfo) {
+                oldInfo.remove();
+            }
+
+            if (selected) {
+                if (selected.value === correctAnswer) {
+                    correct++;
+                    q.classList.add('correct');
+                } else {
+                    q.classList.add('wrong');
+                    const info = document.createElement('div');
+                    info.className = 'correct-answer-text';
+                    info.textContent = 'Jawaban benar: ' + correctAnswer;
+                    q.appendChild(info);
+                }
+            } else {
+                // Belum menjawab
+                q.classList.add('wrong');
+                const info = document.createElement('div');
+                info.className = 'correct-answer-text';
+                info.textContent = 'Belum dijawab. Jawaban benar: ' + correctAnswer;
+                q.appendChild(info);
+            }
+        });
+
+        const score = Math.round((correct / total) * 100);
+        const resultDiv = document.getElementById('result');
+        resultDiv.style.display = 'block';
+        resultDiv.innerHTML = `
+            <b>Hasil Kuis:</b><br>
+            Benar: ${correct} dari ${total} soal<br>
+            Skor: <b>${score}</b><br>
+            ${score === 100 ? 'Mantap! Nilai sempurna! 🎉' :
+              score >= 75 ? 'Bagus! Tinggal sedikit lagi untuk sempurna. 👍' :
+              score >= 50 ? 'Lumayan, tapi masih bisa ditingkatkan. Tetap semangat! 💪' :
+              'Jangan menyerah. Coba ulangi lagi dan pelajari pembahasan ya. 😊'}
+        `;
+        // Scroll ke hasil
+        resultDiv.scrollIntoView({ behavior: 'smooth' });
+    });
+</script>
+</body>
+</html>
